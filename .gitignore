@@ -3,3 +3,10 @@ bin/
 build/
 out/
 .vscode/
+node_modules/
+*.log
+*.exe
+*.dll
+*.obj
+*.pdb
+.DS_Store
