@@ -1,4 +1,4 @@
-# GL-Project
+# CG-Project
 
 A 3D graphics rendering project based on OpenGL, implemented using modern OpenGL techniques.
 
