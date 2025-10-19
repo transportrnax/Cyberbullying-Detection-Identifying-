@@ -6,10 +6,10 @@ A 3D graphics rendering project based on OpenGL, implemented using modern OpenGL
 
 | Name | Student ID | Responsibilities |
 |------|------------|-----------------|
-| Xia Yixin | 2230026171 | Demo Record and Test function in the project |
+| Xia Yixin | 2230026171 | Demo Record, Search resources |
 | Yang Junya | 2230026188 | Code Implementation |
-| Tao Manxi | 2230026145 | Demo Record and Search resources |
-| Su Boxin | 2230026138 | Search resources and Test function in the project |
+| Tao Manxi | 2230026145 | Demo Record, Search resources |
+| Su Boxin | 2230026138 | Search resources, Demo Record |
 
 ## Interaction Guide
 
